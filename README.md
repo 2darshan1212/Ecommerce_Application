@@ -2,30 +2,9 @@ StripeShop 🛒
 
 A Full-Stack E-commerce Application
 
-StripeShop is a full-stack e-commerce application built using React and Node.js.
-This project was created purely for learning purposes — to understand how real-world e-commerce platforms work under the hood, from authentication to cart handling and payment processing.
-
-
-
-Why I Built This
-
-I wanted to move beyond tutorials and actually build something end-to-end.
-
-StripeShop helped me understand:
-
-How frontend and backend communicate in real projects
-
-How authentication works using JWT
-
-How carts and orders are handled in e-commerce systems
-
-How payment gateways like Stripe are integrated
-
-How to structure a scalable backend
-
-This is not meant to be a production-ready store, but a solid learning project.
 
 Tech Stack
+-----------------------------------------------------------------------------
 Frontend
 
 React 19 (with Vite for fast builds)
@@ -195,7 +174,7 @@ PORT=
 
 Known Issues / Future Improvements
 
-This is a learning project, so there’s room to grow:
+ so there’s room to grow:
 
 Add proper form validation
 
@@ -214,19 +193,4 @@ Admin dashboard
 Testing (unit + integration)
 
 TypeScript migration
-
-What I Learned From This Project
-
-How JWT authentication works end-to-end
-
-Designing REST APIs properly
-
-Managing global state using React Context
-
-MongoDB relationships with populate()
-
-Stripe payment flow using Payment Intents
-
-Structuring a real-world MERN project
-
-This project helped me connect a lot of concepts that were previously just theory.
+----------------------------------------------------------------------------------------------
